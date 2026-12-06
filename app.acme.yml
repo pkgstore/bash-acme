@@ -3,7 +3,7 @@ certificates:
   ecc:
     challenge: 'http01'
     account: 'test'
-    keyType: 'EC256'
+    keyType: 'EC384'
     domains:
       - 'example.com'
       - 'mail.example.com'
