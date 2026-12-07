@@ -15,7 +15,7 @@ certificates:
   rsa:
     challenge: 'http01'
     account: 'test'
-    keyType: 'RSA2048'
+    keyType: 'RSA3072'
     domains:
       - 'example.com'
       - 'mail.example.com'
